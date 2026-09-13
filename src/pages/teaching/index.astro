@@ -1,0 +1,71 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { teaching } from '../../data/content';
+---
+
+<BaseLayout
+	title="Teaching | Deen Akrivos"
+	description="Teaching assistant roles at Concordia University."
+	current="teaching"
+>
+	<section class="container section">
+		<h1>
+			<span data-i18n="en">Teaching</span>
+			<span data-i18n="fr">Enseignement</span>
+		</h1>
+		{teaching.map((entry) => (
+			<article class="entry">
+				<div class="entry-head">
+					<div>
+						<h3>
+							<span data-i18n="en">{entry.course.en}</span>
+							<span data-i18n="fr">{entry.course.fr}</span>
+						</h3>
+						<p class="role muted">
+							<span data-i18n="en">{entry.role.en}</span>
+							<span data-i18n="fr">{entry.role.fr}</span>
+							{' '}&middot; {entry.org}
+						</p>
+					</div>
+					<span class="years mono muted">{entry.years}</span>
+				</div>
+			</article>
+		))}
+	</section>
+</BaseLayout>
+
+<style>
+	.section {
+		padding-top: var(--space-6);
+		padding-bottom: var(--space-6);
+	}
+
+	.entry {
+		border-bottom: 1px solid var(--color-hairline);
+		padding: var(--space-4) 0;
+	}
+
+	.entry:last-child {
+		border-bottom: none;
+	}
+
+	.entry-head {
+		display: flex;
+		justify-content: space-between;
+		gap: var(--space-3);
+		align-items: baseline;
+	}
+
+	.entry h3 {
+		margin: 0;
+	}
+
+	.role {
+		margin: var(--space-1) 0 0;
+	}
+
+	.years {
+		white-space: nowrap;
+		font-size: 0.85rem;
+	}
+</style>

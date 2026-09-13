@@ -104,6 +104,28 @@ export const work: WorkEntry[] = [
 	},
 ];
 
+export type TeachingEntry = {
+	course: Bi;
+	org: string;
+	role: Bi;
+	years: string;
+};
+
+export const teaching: TeachingEntry[] = [
+	{
+		course: { en: 'Transform Calculus and PDEs', fr: 'Calcul de transformation et EDP' },
+		org: 'Concordia University',
+		role: { en: 'Teaching Assistant', fr: "Auxiliaire d'enseignement" },
+		years: '2026',
+	},
+	{
+		course: { en: 'Thermodynamics', fr: 'Thermodynamique' },
+		org: 'Concordia University',
+		role: { en: 'Teaching Assistant', fr: "Auxiliaire d'enseignement" },
+		years: '2026',
+	},
+];
+
 export type ProjectEntry = {
 	title: Bi;
 	org?: string;
