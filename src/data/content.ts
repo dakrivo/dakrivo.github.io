@@ -166,7 +166,6 @@ export const researchProjects: ProjectEntry[] = [
 			en: 'A framework and toolkit for training reinforcement-learning turbulence closure models that correct RANS predictions against high-fidelity DNS/LES data, coupling OpenFOAM with PyTorch during training and a C++/LibTorch pipeline for production CFD inference. Built a standardized high-fidelity dataset, validated closures across multiple flow geometries, and co-supervised an undergraduate capstone team building a water tunnel for the CTRL.',
 			fr: "Un cadre et une boîte à outils pour entraîner des modèles de fermeture de turbulence par apprentissage par renforcement, corrigeant les prédictions RANS à partir de données DNS/LES haute-fidélité, couplant OpenFOAM et PyTorch à l'entraînement et un pipeline C++/LibTorch pour l'inférence en production. Un jeu de données haute-fidélité standardisé a été constitué, les fermetures validées sur plusieurs géométries d'écoulement, en co-supervisant une équipe de capstone au premier cycle construisant un tunnel hydrodynamique pour le CTRL.",
 		},
-		images: ['ml-turbulence/framework.png'],
 		featured: true,
 	},
 ];
